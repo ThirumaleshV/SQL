@@ -1,8 +1,13 @@
 -- To create database 
 create database sqllearn;
+create database if not exists sqllearn;
 
 -- To delete database
 DROP DATABASE temp1;
+DROP DATABASE IF EXISTS temp1;
+
+show databases;
+show tables;
 
 use sqllearn;
 
@@ -19,3 +24,6 @@ insert into student values(2,"krish",24);
 
 -- To display
 select * from student;
+
+-- To delete table
+DROP TABLE student;
